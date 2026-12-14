@@ -172,7 +172,7 @@
             padding: 1.25rem 1.1rem;
             display: flex;
             flex-direction: column;
-            justify-content: center;
+            justify-content: flex-start;
             transition: border-color var(--transition-fast), transform var(--transition-fast);
         }
         .care-metric-tile:hover {
@@ -715,7 +715,7 @@
                         <div class="care-metric-tile">
                             <div class="care-metric-icon"><i class="fas fa-notes-medical"></i></div>
                             <span>Patient Preparation</span>
-                            <strong>No Caffeine 12h Prior</strong>
+                            <strong>No Caffeine 12h</strong>
                         </div>
                         <div class="care-metric-tile">
                             <div class="care-metric-icon"><i class="fas fa-file-waveform"></i></div>
@@ -837,7 +837,7 @@
             metrics: [
               { icon: 'fa-clock', label: 'Estimated Duration', val: '30 – 45 Minutes' },
               { icon: 'fa-feather', label: 'Comfort & Type', val: '100% Non-Invasive' },
-              { icon: 'fa-notes-medical', label: 'Patient Preparation', val: 'No Caffeine 12h Prior' },
+              { icon: 'fa-notes-medical', label: 'Patient Preparation', val: 'No Caffeine 12h' },
               { icon: 'fa-file-waveform', label: 'Report Delivery', val: 'Same-Day Results' }
             ]
           },
@@ -852,9 +852,9 @@
             ],
             metrics: [
               { icon: 'fa-clock', label: 'Clinic Setup Time', val: '20 – 30 Minutes' },
-              { icon: 'fa-feather', label: 'Comfort & Type', val: 'Pain-Free & Shower-Safe' },
-              { icon: 'fa-notes-medical', label: 'Patient Preparation', val: 'No Lotions on Chest' },
-              { icon: 'fa-file-waveform', label: 'Report Delivery', val: 'Within 24 Hours of Return' }
+              { icon: 'fa-feather', label: 'Comfort & Type', val: 'Shower-Safe Patch' },
+              { icon: 'fa-notes-medical', label: 'Patient Preparation', val: 'No Chest Lotions' },
+              { icon: 'fa-file-waveform', label: 'Report Delivery', val: '24h Post-Return' }
             ]
           },
           prevent: {
@@ -869,7 +869,7 @@
             metrics: [
               { icon: 'fa-clock', label: 'Estimated Duration', val: '60 Minutes Total' },
               { icon: 'fa-feather', label: 'Comfort & Type', val: 'Zero Radiation Exam' },
-              { icon: 'fa-notes-medical', label: 'Patient Preparation', val: 'Fasting 8h & Running Shoes' },
+              { icon: 'fa-notes-medical', label: 'Patient Preparation', val: '8h Fast & Sneakers' },
               { icon: 'fa-file-waveform', label: 'Report Delivery', val: 'Immediate Post-Visit' }
             ]
           },
@@ -884,8 +884,8 @@
             ],
             metrics: [
               { icon: 'fa-clock', label: 'Estimated Duration', val: '45 – 90 Minutes' },
-              { icon: 'fa-feather', label: 'Comfort & Type', val: 'Outpatient Comfortable' },
-              { icon: 'fa-notes-medical', label: 'Patient Preparation', val: 'Light Breakfast / No Tea' },
+              { icon: 'fa-feather', label: 'Comfort & Type', val: 'Gentle Outpatient' },
+              { icon: 'fa-notes-medical', label: 'Patient Preparation', val: 'Light Meal, No Tea' },
               { icon: 'fa-file-waveform', label: 'Report Delivery', val: '24 – 48 Hours' }
             ]
           }

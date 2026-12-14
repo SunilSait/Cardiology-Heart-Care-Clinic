@@ -15,7 +15,8 @@
     <title>About Us — CardioVita Heart Care</title>
     <style>
         .about-hero{position:relative;min-height:440px;display:flex;align-items:center;background-size:cover;background-position:center}
-        .about-hero-overlay{position:absolute;inset:0;background:linear-gradient(135deg,rgba(230, 28, 28,.65),rgba(185, 28, 28,.58))}
+        .about-hero-overlay{position:absolute;inset:0;background:linear-gradient(135deg,rgba(15, 17, 23, 0.88) 0%,rgba(92, 13, 23, 0.85) 50%,rgba(230, 28, 28, 0.75) 100%)}
+        html.dark .about-hero-overlay,:root.dark .about-hero-overlay{background:linear-gradient(135deg,rgba(11, 4, 6, 0.94) 0%,rgba(45, 8, 14, 0.90) 50%,rgba(185, 28, 28, 0.75) 100%)}
         .about-hero-content{position:relative;z-index:2;color:#fff;text-align:center;width:100%}
         .about-hero-content h1{color:#fff;margin-bottom:.75rem;text-shadow:0 2px 14px rgba(0,0,0,.35)}
         .about-hero-content p{color:rgba(255,255,255,.95);font-size:1.0625rem;max-width:640px;margin:0 auto;text-shadow:0 1px 8px rgba(0,0,0,.3)}
@@ -648,7 +649,6 @@
             .facility-stats{grid-template-columns:1fr;gap:1.5rem}
             .story-img{height:260px}
             .values-img{height:320px;min-height:unset}
-            .philosophy-grid{grid-template-columns:1fr}
             .values-grid{grid-template-columns:1fr}
             .timeline-line{left:20px;transform:none}
             [dir="rtl"] .timeline-line{left:auto;right:20px}
@@ -659,6 +659,9 @@
             .timeline-dot{left:20px;top:24px;transform:translate(-50%,0)}
             [dir="rtl"] .timeline-dot{left:auto;right:20px;transform:translate(50%,0)}
             .timeline-img{height:360px}
+        }
+        @media(max-width:576px){
+            .philosophy-grid{grid-template-columns:1fr}
         }
         @media(max-width:480px){
             .timeline-img{height:240px}

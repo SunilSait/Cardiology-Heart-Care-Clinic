@@ -3893,9 +3893,9 @@ html.dark .subscribe-form input {
 }
 
 /* ==========================================================================
-   MOBILE CARD LAYOUT FOR DASHBOARD TABLES (<= 768px)
+   MOBILE CARD LAYOUT FOR DASHBOARD TABLES (<= 576px)
    ========================================================================== */
-@media (max-width: 768px) {
+@media (max-width: 576px) {
     .dash-table-wrap {
         border: none !important;
         background: transparent !important;
